@@ -1,0 +1,14 @@
+Exoplanet Detection Results
+===========================
+
+Accuracy: 0.9912280701754386
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      1.00      1.00       565
+           1       0.00      0.00      0.00         5
+
+    accuracy                           0.99       570
+   macro avg       0.50      0.50      0.50       570
+weighted avg       0.98      0.99      0.99       570
